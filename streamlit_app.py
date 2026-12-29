@@ -28,21 +28,15 @@ BASE = Path(__file__).resolve().parent
 # 2. DOSYA YOLLARI
 # =========================================================
 
-MODEL1_PATH = BASE / "models/advanced_model1/model1_gradient_boosting.pkl"
+MODEL1_PATH = BASE / "model1_gradient_boosting.pkl"
 
-MODEL2_PATH = BASE / "models/advanced_model2/model2_random_forest.pkl"
-MODEL2_INFO_PATH = BASE / "models/advanced_model2/model2_model_info.json"
+MODEL2_PATH = BASE / "model2_random_forest.pkl"
+MODEL2_INFO_PATH = BASE / "model2_model_info.json"
 
-MODEL3_PATH = BASE / "data/processed/model3/MODEL3_COMPARISON_SUMMARY.csv"
+MODEL3_PATH = BASE / "MODEL3_COMPARISON_SUMMARY.csv"
 
-MODEL4_PATH = BASE / "data/processed/MODEL4_FINAL_1998_OZELLIK.csv"
-MODEL4_CANDIDATES_PATH = BASE / "data/processed/MODEL4_FINAL_1998_KOMBINASYON.csv"
-
-MODEL1_SHAP_IMPORTANCE = BASE / "data/processed/MODEL1_SHAP_IMPORTANCE.png"
-MODEL1_SHAP_SUMMARY = BASE / "data/processed/MODEL1_SHAP_SUMMARY.png"
-
-MODEL2_SHAP_IMPORTANCE = BASE / "data/processed/MODEL2_SHAP_IMPORTANCE.png"
-MODEL2_SHAP_SUMMARY = BASE / "data/processed/MODEL2_SHAP_SUMMARY.png"
+MODEL4_PATH = BASE / "MODEL4_FINAL_1998_OZELLIK.csv"
+MODEL4_CANDIDATES_PATH = BASE / "MODEL4_FINAL_1998_KOMBINASYON.csv"
 
 
 # =========================================================
