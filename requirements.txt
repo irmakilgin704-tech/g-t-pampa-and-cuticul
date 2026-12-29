@@ -1,12 +1,6 @@
-
 streamlit
 pandas
 numpy
 scikit-learn
-xgboost
 rdkit
-shap
-matplotlib
-seaborn
 joblib
-openpyxl
